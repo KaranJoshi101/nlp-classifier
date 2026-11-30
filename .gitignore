@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+data/raw/*
+!data/raw/.gitkeep
+models/*
+!models/.gitkeep
+reports/figures/*
+reports/model_comparison.csv
+submission.csv
