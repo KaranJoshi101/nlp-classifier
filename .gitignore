@@ -11,5 +11,4 @@ data/raw/*
 models/*
 !models/.gitkeep
 reports/figures/*
-reports/model_comparison.csv
 submission.csv
